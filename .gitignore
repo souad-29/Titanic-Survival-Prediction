@@ -18,3 +18,7 @@ Thumbs.db
 
 # Dataset files
 data/
+submission.csv
+
+#notebook
+titanic-private.ipynb
