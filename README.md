@@ -17,12 +17,16 @@ The selected model is a tuned Random Forest.
 
 | Metric | Score |
 |---|---|
-| Cross-validation accuracy | 0.833 |
-| Validation accuracy | 0.816 |
-| Precision | 0.781 |
-| Recall | 0.725 |
-| F1-score | 0.752 |
-| ROC-AUC | 0.856 |
+| Cross-validation accuracy | 0.834 |
+| Validation accuracy | 0.810 |
+| Precision | 0.778 |
+| Recall | 0.710 |
+| F1-score | 0.742 |
+| ROC-AUC | 0.848 |
+
+A simple gender rule (all women survive, all men die) reaches 0.789 in
+cross-validation and 0.777 on the validation set, so the model adds a modest
+improvement over it.
 
 Performance differs across sex and passenger class. For example, the model
 identified only 7% of the male first-class survivors.
